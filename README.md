@@ -1,7 +1,7 @@
 # Hi there 👋
 I am Yashi Singh.
 
-## 🎓 Currently doing my Btech in Computer Science and Engineering(Core).
+## 🎓 Currently pursuing my Btech in Computer Science and Engineering(Core).
 
 📚 Year: 1st year 
 
